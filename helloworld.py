@@ -1,1 +1,1 @@
-print("ET1035 - DevOps")
+print("ET1035 - DevOps for AIoT")
